@@ -1,38 +1,219 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #d9cece;
+    background-color: #0b0a0a;
+    line-height: 1.6;
+    padding-top: 70px; 
+}
+header {
+    background: #231f1f; 
+    padding: 1rem 2rem;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 1000;
+    border-bottom: 1px solid rgb(34, 2, 2);
+    overflow-x: hidden; /* ensures nav doesn't leak outside */
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header-container {
+  gap:3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Title / Logo */
+.header-left h1 {
+    margin: 0;
+    color: #ebeff0;
+    font-size: 1.5rem; 
+    white-space: nowrap;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Scrollable horizontal nav container */
+.header-right {
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
 }
 
-.App-link {
-  color: #61dafb;
+/* Nav list */
+.header-right ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 1.5rem;
+    padding: 0;
+    margin: 0;
+    overflow-x: auto;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Nav items */
+.header-right ul li {
+    font-size: 1rem;
+    white-space: nowrap;
 }
+
+/* Links */
+.header-right ul li a {
+    color: #e6edf1; 
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s; 
+}
+
+.header-right ul li a:hover {
+    color: #828297; 
+}
+
+/* Optional: hide scrollbar but allow scroll */
+.header-right ul::-webkit-scrollbar {
+    display: none;
+}
+
+#start {
+    background:  linear-gradient(300deg, #09242d, #1f3f4d, #3f6177);  
+    padding: 12rem 2rem; 
+    text-align: center;
+    color: #ffffff;
+}
+#start h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem; 
+    font-weight: bold;
+    color: rgb(248, 248, 248);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.273); 
+}
+#start p {
+    font-size: 1.4rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: #efe8e8; 
+}
+section {
+    padding: 6rem 3rem; 
+    text-align: center; 
+    background-color: #000101; 
+}
+section h2 {
+    color: #1c6292;
+    border-bottom: 2px solid #2f5f93; 
+    padding-bottom: 1rem; 
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem; 
+    font-weight: bold; 
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.project {
+    margin-bottom: 2rem;
+}
+.project h3 {
+    font-size: 2rem; 
+    color:rgb(249, 249, 249);
+    margin-bottom: 0.5rem;
+}
+section p, .project p {
+    font-size: 1.6rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #dee1e2;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    color: #dee4e8;
+}
+ul li {
+    font-size: 1.6rem; 
+    margin: 1rem 0; 
+}
+a {
+    color: #627383; 
+    text-decoration: none;
+    transition: color 0.3s; 
+}
+a:hover {
+    color: #c58989;
+}
+footer {
+    background: #2a2a2a; 
+    padding: 1.5rem;
+    text-align: center;
+    color: #f4eaea; 
+}
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+.contact-icons a {
+    color: #1f5b94; 
+    font-size: 2rem; 
+    text-decoration: none;
+    transition: color 0.3s; 
+}
+.contact-icons a:hover {
+    color: #ade3ed; 
+}
+#professional-experience {
+    padding: 6rem 3rem;
+    background-color: #0d0d0d;
+    text-align: center;
+}
+
+#professional-experience h2 {
+    color: #1c6292;
+    border-bottom: 2px solid #2f5f93;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    font-weight: bold;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.experience h3 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    margin-top: 2rem;
+}
+
+.experience p {
+    font-size: 1.4rem;
+    color: #dee1e2;
+    margin-bottom: 1rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.experience ul {
+    list-style-type: disc;
+    padding-left: 2rem;
+    color: #dee1e2;
+    margin: 1.5rem auto;
+    max-width: 900px;
+    text-align: left;
+}
+
+.experience ul ul {
+    list-style-type: circle;
+    padding-left: 1.5rem;
+}
+
